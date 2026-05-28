@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinergy | Soluções de Alta Performance em Engenharia Elétrica</title>
+    <!-- Google Fonts: Jost (Futura alternative) and Plus Jakarta Sans (Telegraf alternative) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Montserrat:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Folha de estilo externa -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+    <!-- Cabeçalho / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Sinergy" class="logo-img" onload="this.style.display='block'; document.getElementById('logo-fallback-header').style.display='none';" onerror="this.style.display='none'; document.getElementById('logo-fallback-header').style.display='inline-flex';" style="display: none;">
+                <span id="logo-fallback-header" class="logo-fallback-container">
+                    <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+                    <span class="logo-text">SINERGY</span>
+                </span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#inicio" class="nav-link active">Início</a>
+                <a href="#sobre" class="nav-link">Sobre Nós</a>
+                <a href="#diferenciais" class="nav-link">Diferenciais</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#contato" class="btn btn-primary">Falar com um Consultor</a>
+            </div>
+            <button class="menu-toggle" aria-label="Abrir Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Seção Hero (Dobra Principal) -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="energy-glow glow-1"></div>
+            <div class="energy-glow glow-2"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span> Engenharia Elétrica de Alta Performance
+                </div>
+                <h1 class="hero-title">
+                    Transformando <span class="gradient-orange">Potencial</span> em <span class="gradient-red">Potência</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Soluções eficientes, inovadoras e de alto nível técnico em engenharia elétrica no Rio Grande do Norte. Desenvolvemos o futuro energético de sua empresa.
+                </p>
+                <div class="hero-actions">
+                    <a href="#servicos" class="btn btn-primary btn-lg">Explorar Nossos Serviços</a>
+                    <a href="#sobre" class="btn btn-outline btn-lg">Conhecer a Sinergy</a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="hero-lead-card">
+                    <div class="lead-card-header">
+                        <h3>Solicitar Orçamento Grátis</h3>
+                        <p>Retorno dos nossos consultores em até 24h úteis</p>
+                    </div>
+                    <form id="heroLeadForm" class="hero-mini-form">
+                        <div class="form-group">
+                            <label for="hero-name" class="sr-only">Seu Nome</label>
+                            <input type="text" id="hero-name" required placeholder="Seu Nome Completo">
+                        </div>
+                        <div class="form-group">
+                            <label for="hero-email" class="sr-only">Seu E-mail</label>
+                            <input type="email" id="hero-email" required placeholder="Seu melhor E-mail">
+                        </div>
+                        <div class="form-group">
+                            <label for="hero-phone" class="sr-only">Seu WhatsApp</label>
+                            <input type="text" id="hero-phone" required placeholder="WhatsApp (com DDD)">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Solicitar Análise Gratuita <i class="fas fa-arrow-right"></i></button>
+                    </form>
+                    <div id="heroFormFeedback" class="feedback-msg hidden"></div>
+                    <div class="lead-card-footer">
+                        <span><i class="fas fa-shield-halved"></i> Seus dados estão 100% seguros</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Parceiros / Clientes Atendidos -->
+    <section class="partners-section">
+        <div class="container">
+            <h3 class="partners-title">Empresas e Parceiros que Confiam na Sinergy</h3>
+            <div class="partners-marquee">
+                <div class="marquee-track">
+                    <!-- Primeiro grupo de logos reais -->
+                    <div class="partner-logo"><img src="client1.png" alt="Cliente Requinte Buffet"></div>
+                    <div class="partner-logo"><img src="client2.png" alt="Cliente Bee Delivery"></div>
+                    <div class="partner-logo"><img src="client3.png" alt="Cliente Motoeste"></div>
+                    <div class="partner-logo"><img src="client4.png" alt="Cliente Josué Buffet"></div>
+                    <div class="partner-logo"><img src="client5.png" alt="Cliente Brisanet"></div>
+                    <div class="partner-logo"><img src="client6.png" alt="Cliente Hotel VillaOeste"></div>
+                    <div class="partner-logo"><img src="client7.png" alt="Cliente Thermas Mossoró"></div>
+                    <div class="partner-logo"><img src="client8.png" alt="Cliente ADUERN"></div>
+                    <div class="partner-logo"><img src="client9.png" alt="Cliente ALBEM"></div>
+                    <!-- Repetição para o loop infinito contínuo -->
+                    <div class="partner-logo"><img src="client1.png" alt="Cliente Requinte Buffet"></div>
+                    <div class="partner-logo"><img src="client2.png" alt="Cliente Bee Delivery"></div>
+                    <div class="partner-logo"><img src="client3.png" alt="Cliente Motoeste"></div>
+                    <div class="partner-logo"><img src="client4.png" alt="Cliente Josué Buffet"></div>
+                    <div class="partner-logo"><img src="client5.png" alt="Cliente Brisanet"></div>
+                    <div class="partner-logo"><img src="client6.png" alt="Cliente Hotel VillaOeste"></div>
+                    <div class="partner-logo"><img src="client7.png" alt="Cliente Thermas Mossoró"></div>
+                    <div class="partner-logo"><img src="client8.png" alt="Cliente ADUERN"></div>
+                    <div class="partner-logo"><img src="client9.png" alt="Cliente ALBEM"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós (Missão & Visão) -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre a <span class="gradient-orange">Sinergy</span></h2>
+                <p class="section-subtitle">Conectando excelência técnica, inovação e sustentabilidade para impulsionar o seu negócio.</p>
+            </div>
+            <div class="about-grid">
+                <!-- Card Missão -->
+                <div class="about-card mission-card">
+                    <div class="card-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Nossa Missão</h3>
+                    <p class="card-highlight">Transformar potencial em potência por meio de soluções eficientes.</p>
+                    <p class="card-text">
+                        Nossa missão é entregar soluções de alta performance técnica em engenharia elétrica. Oferecemos serviços especializados e de ponta, agregando valor, segurança e inovação tecnológica para capacitar indústrias, comércios e residências a crescerem de forma sustentável e transparente.
+                    </p>
+                </div>
+                
+                <!-- Card Visão -->
+                <div class="about-card vision-card">
+                    <div class="card-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Nossa Visão</h3>
+                    <p class="card-highlight">Ser referência consolidada em engenharia no Rio Grande do Norte.</p>
+                    <p class="card-text">
+                        Buscar incessantemente a excelência na engenharia elétrica no RN, guiando-nos pela melhoria contínua, parcerias sólidas e investimento no desenvolvimento de nossa equipe. Queremos contribuir diretamente para o avanço tecnológico, crescimento econômico e desenvolvimento regional.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Métricas / Diferenciais -->
+    <section id="diferenciais" class="metrics-section">
+        <div class="container">
+            <div class="metrics-grid">
+                
+                <div class="metric-card">
+                    <div class="metric-num-wrapper">
+                        <span class="metric-num" data-target="7">0</span><span class="metric-plus">+</span>
+                    </div>
+                    <h4>Anos no Mercado</h4>
+                    <p>Mais de 7 anos de atuação sólida e experiência técnica acumulada no cenário do RN.</p>
+                </div>
+
+                <div class="metric-card highlight-card">
+                    <div class="metric-num-wrapper">
+                        <span class="metric-num" data-target="100">0</span><span class="metric-plus">%</span>
+                    </div>
+                    <h4>Recomendação</h4>
+                    <p>Absoluta satisfação e aprovação de todos os nossos parceiros e clientes atendidos.</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-num-wrapper">
+                        <span class="metric-num" data-target="120">0</span><span class="metric-plus">+</span>
+                    </div>
+                    <h4>Soluções Entregues</h4>
+                    <p>Mais de 120 soluções de alta complexidade implementadas com absoluto sucesso.</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon-badge"><i class="fas fa-shield-halved"></i></div>
+                    <h4>Segurança Energética</h4>
+                    <p>Projetos focados em blindar sua empresa contra oscilações e garantir estabilidade.</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon-badge"><i class="fas fa-lightbulb"></i></div>
+                    <h4>Soluções Inovadoras</h4>
+                    <p>Uso de tecnologias de ponta e metodologias ágeis em toda a nossa gama de serviços.</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon-badge"><i class="fas fa-users"></i></div>
+                    <h4>Clientes Impactados</h4>
+                    <p>Empresas, indústrias e redes comerciais com eficiência energética e redução de custos reais.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços (Com Abas Interativas) -->
+    <section id="servicos" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Portfólio de Serviços</h2>
+                <p class="section-subtitle">Soluções completas e qualificadas sob medida para atender às necessidades do seu negócio.</p>
+            </div>
+
+            <!-- Abas Navigation -->
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="instalacoes">
+                    <i class="fas fa-tools"></i> Instalações Elétricas
+                </button>
+                <button class="tab-btn" data-tab="solar">
+                    <i class="fas fa-solar-panel"></i> Energia Solar
+                </button>
+                <button class="tab-btn" data-tab="gestao">
+                    <i class="fas fa-chart-line"></i> Gestão & Eficiência
+                </button>
+            </div>
+
+            <!-- Conteúdo das Abas -->
+            <div class="tabs-content">
+                
+                <!-- Categoria 1: Instalações Elétricas -->
+                <div class="tab-pane active" id="tab-instalacoes">
+                    <div class="services-grid">
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-drafting-compass"></i></div>
+                            <h3>Projeto de Instalações Elétricas</h3>
+                            <p>Desenvolvimento e dimensionamento técnico rigoroso de instalações de baixa e média tensão.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-sync-alt"></i></div>
+                            <h3>As Built das Instalações</h3>
+                            <p>Mapeamento e atualização fiel de como as instalações elétricas foram de fato executadas.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-clipboard-check"></i></div>
+                            <h3>Laudo de Instalações Elétricas</h3>
+                            <p>Perícia técnica e diagnósticos completos garantindo conformidade com as normas vigentes (NR-10, NBR 5410).</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-lightbulb"></i></div>
+                            <h3>Projeto Luminotécnico</h3>
+                            <p>Dimensionamento inteligente de iluminação para otimizar conforto visual e economia energética.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-network-wired"></i></div>
+                            <h3>Projeto de Cabeamento Estruturado</h3>
+                            <p>Planejamento completo de redes de comunicação rápidas, estáveis e escaláveis.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-ethernet"></i></div>
+                            <h3>Cabeamento Estruturado (Execução)</h3>
+                            <p>Instalação profissional e certificação de redes de dados, telefonia e infraestrutura.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-building-circle-check"></i></div>
+                            <h3>Projeto de MUC</h3>
+                            <p>Projetos de Medição Unificada Coletiva para condomínios residenciais e comerciais de forma organizada.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-cloud-bolt"></i></div>
+                            <h3>Projeto e Laudo de SPDA</h3>
+                            <p>Proteção contra descargas atmosféricas (Para-raios), elaboração de laudos de continuidade e projetos de conformidade com a NBR 5419.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoria 2: Energia Solar -->
+                <div class="tab-pane" id="tab-solar">
+                    <div class="services-grid">
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-sun"></i></div>
+                            <h3>Projeto Fotovoltaico</h3>
+                            <p>Dimensionamento de geradores solares de micro e minigeração sob medida para máxima geração.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-hand-holding-hand"></i></div>
+                            <h3>Assessoria Solar</h3>
+                            <p>Suporte completo na escolha de fornecedores, análise técnica de propostas e homologação na concessionária.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+                            <h3>Comissionamento de Sistema Solar</h3>
+                            <p>Testes de funcionamento detalhados antes da ativação final para certificar a performance e a segurança.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-truck-ramp-box"></i></div>
+                            <h3>Realocação de Sistema Fotovoltaico</h3>
+                            <p>Desinstalação técnica e reinstalação segura dos seus painéis solares para novos locais física e legalmente.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoria 3: Gestão & Eficiência -->
+                <div class="tab-pane" id="tab-gestao">
+                    <div class="services-grid">
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                            <h3>Análise Tarifária</h3>
+                            <p>Estudo detalhado das contas de luz para enquadramento na melhor modalidade tarifária e redução de custos fixos.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-seedling"></i></div>
+                            <h3>Gestão Energética</h3>
+                            <p>Acompanhamento contínuo dos padrões de consumo e controle integrado de demanda para prevenir multas.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-charging-station"></i></div>
+                            <h3>Viabilidade de Geradores</h3>
+                            <p>Análise técnica e financeira para integração de geradores de energia durante horários de ponta ou emergências.</p>
+                        </div>
+                        <div class="service-item">
+                            <div class="s-icon"><i class="fas fa-chart-pie"></i></div>
+                            <h3>Consultoria de Eficiência Energética</h3>
+                            <p>Identificação de fontes de desperdício em equipamentos e motores, propondo planos de redução de consumo.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-intro">
+                    <h2>Impulsione o Potencial de sua Empresa</h2>
+                    <p>Fale com os nossos consultores e garanta segurança energética, eficiência e economia para o seu negócio no RN.</p>
+                    <div class="contact-details">
+                        <div class="c-info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>contato@sinergyjunior.com.br</span>
+                        </div>
+                        <div class="c-info-item">
+                            <i class="fas fa-location-dot"></i>
+                            <span>Mossoró - Rio Grande do Norte, Brasil</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="sinergyForm" class="sinergy-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nome Completo</label>
+                                <input type="text" id="name" required placeholder="Digite seu nome">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail Corporativo</label>
+                                <input type="email" id="email" required placeholder="Ex: nome@empresa.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service-type">Serviço de Interesse</label>
+                            <select id="service-type" required>
+                                <option value="" disabled selected>Selecione uma opção...</option>
+                                <optgroup label="Instalações & SPDA">
+                                    <option value="instalacoes">Projeto/Laudo de Instalações Elétricas</option>
+                                    <option value="spda">Projeto/Laudo de SPDA</option>
+                                    <option value="luminotecnico">Projeto Luminotécnico</option>
+                                    <option value="cabeamento">Cabeamento Estruturado</option>
+                                </optgroup>
+                                <optgroup label="Energia Solar">
+                                    <option value="solar-projeto">Projeto ou Assessoria Solar</option>
+                                    <option value="solar-comissionamento">Comissionamento Solar</option>
+                                </optgroup>
+                                <optgroup label="Gestão & Eficiência">
+                                    <option value="tarifaria">Análise Tarifária / Gestão Energética</option>
+                                    <option value="eficiencia">Consultoria de Eficiência</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem ou Detalhes do Projeto</label>
+                            <textarea id="message" rows="4" placeholder="Descreva brevemente sua necessidade..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-lg">Enviar Solicitação <i class="fas fa-arrow-right"></i></button>
+                    </form>
+                    <div id="formSuccessMessage" class="feedback-msg hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <a href="#" class="logo">
+                    <img src="logo.png" alt="Sinergy" class="logo-img" onload="this.style.display='block'; document.getElementById('logo-fallback-footer').style.display='none';" onerror="this.style.display='none'; document.getElementById('logo-fallback-footer').style.display='inline-flex';" style="display: none;">
+                    <span id="logo-fallback-footer" class="logo-fallback-container">
+                        <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+                        <span class="logo-text">SINERGY</span>
+                    </span>
+                </a>
+                <p class="footer-moto">Transformando potencial em potência, fornecendo soluções de engenharia elétrica de alto nível que impulsionam o crescimento e a eficiência industrial no Rio Grande do Norte.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/sinergyjr/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/sinergyjr" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/sinergyjroficial/?locale=pt_BR" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sinergy Jr. Todos os direitos reservados.</p>
+                <p class="footer-creditos">Desenvolvido pelo time de marketing da Sinergy Jr.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp (CRO) -->
+    <a href="https://api.whatsapp.com/send?phone=5584997069312&text=Ol%C3%A1%2C%20equipe%20Sinergy!%20Gostaria%20de%20falar%20com%20um%20dos%20seus%20consultores." class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+        <span class="whatsapp-tooltip">Dúvidas? Fale com um dos nossos consultores!</span>
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Lógica JavaScript externa -->
+    <script src="script.js"></script>
+</body>
+</html>
